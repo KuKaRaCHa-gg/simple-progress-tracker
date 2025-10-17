@@ -1,0 +1,300 @@
+/* Simple Progress Tracker Styles - Minimalist & Professional */
+
+/* Main container */
+.tracker-view-container {
+	padding: 20px;
+	height: 100%;
+	overflow-y: auto;
+}
+
+/* Tabs navigation */
+.tracker-tabs-nav {
+	display: flex;
+	gap: 5px;
+	margin-bottom: 20px;
+	border-bottom: 2px solid var(--background-modifier-border);
+	padding-bottom: 10px;
+}
+
+.tracker-tab,
+.tracker-tab-active {
+	padding: 8px 16px;
+	border: none;
+	background: transparent;
+	cursor: pointer;
+	font-size: 14px;
+	font-weight: 500;
+	color: var(--text-muted);
+	transition: all 0.2s ease;
+	border-radius: 4px 4px 0 0;
+}
+
+.tracker-tab:hover {
+	background: var(--background-modifier-hover);
+	color: var(--text-normal);
+}
+
+.tracker-tab-active {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+/* Content area */
+.tracker-content {
+	padding: 10px 0;
+}
+
+.tracker-content h2 {
+	margin-bottom: 20px;
+	color: var(--text-normal);
+	font-size: 24px;
+	font-weight: 600;
+}
+
+.tracker-content h3 {
+	margin: 15px 0 10px 0;
+	color: var(--text-normal);
+	font-size: 18px;
+	font-weight: 500;
+}
+
+/* Forms */
+.tracker-form {
+	max-width: 600px;
+}
+
+.form-group {
+	margin-bottom: 15px;
+}
+
+.form-group label {
+	display: block;
+	margin-bottom: 5px;
+	font-size: 13px;
+	font-weight: 500;
+	color: var(--text-muted);
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group textarea {
+	width: 100%;
+	padding: 8px 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 4px;
+	background: var(--background-primary);
+	color: var(--text-normal);
+	font-size: 14px;
+	font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+	outline: none;
+	border-color: var(--interactive-accent);
+	box-shadow: 0 0 0 2px var(--interactive-accent-hover);
+}
+
+.form-group textarea {
+	resize: vertical;
+	min-height: 60px;
+}
+
+/* Buttons */
+button.mod-cta {
+	padding: 10px 20px;
+	border: none;
+	border-radius: 4px;
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	font-size: 14px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+button.mod-cta:hover {
+	background: var(--interactive-accent-hover);
+}
+
+button.mod-cta:active {
+	transform: translateY(1px);
+}
+
+/* Progress stats */
+.progress-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 15px;
+	margin: 20px 0;
+}
+
+.stat-item {
+	padding: 15px;
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+	font-size: 16px;
+	font-weight: 500;
+	text-align: center;
+}
+
+.today-exp {
+	margin: 15px 0;
+	padding: 15px;
+	background: var(--background-secondary-alt);
+	border-left: 4px solid var(--interactive-accent);
+	border-radius: 4px;
+	font-size: 16px;
+	font-weight: 500;
+}
+
+/* Progress bars */
+.progress-bar-container {
+	margin: 15px 0;
+}
+
+.progress-bar-label {
+	font-size: 13px;
+	margin-bottom: 5px;
+	color: var(--text-muted);
+	font-weight: 500;
+}
+
+.progress-bar-bg {
+	width: 100%;
+	height: 24px;
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 12px;
+	overflow: hidden;
+	position: relative;
+}
+
+.progress-bar-fill {
+	height: 100%;
+	background: linear-gradient(90deg, var(--interactive-accent), var(--interactive-accent-hover));
+	transition: width 0.5s ease;
+	border-radius: 12px;
+}
+
+/* Charts */
+.chart-section {
+	margin: 30px 0;
+	padding: 20px;
+	background: var(--background-secondary);
+	border-radius: 8px;
+	border: 1px solid var(--background-modifier-border);
+}
+
+.chart-section h3 {
+	margin-top: 0;
+	margin-bottom: 20px;
+	padding-bottom: 10px;
+	border-bottom: 2px solid var(--background-modifier-border);
+}
+
+.chart-container {
+	margin: 20px 0;
+	padding: 15px;
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+}
+
+.chart-container-center {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 20px 0;
+	padding: 15px;
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+}
+
+.tracker-content svg {
+	max-width: 100%;
+	height: auto;
+	display: block;
+	margin: 0 auto;
+}
+
+.empty-message {
+	padding: 40px;
+	text-align: center;
+	font-size: 16px;
+	color: var(--text-muted);
+	font-style: italic;
+}
+
+.data-info {
+	padding: 10px 15px;
+	background: var(--background-secondary-alt);
+	border-radius: 4px;
+	font-size: 13px;
+	color: var(--text-muted);
+	margin-bottom: 20px;
+	text-align: center;
+}
+
+/* Notices */
+.notice {
+	padding: 12px 16px;
+	margin: 15px 0;
+	border-radius: 4px;
+	font-size: 14px;
+	animation: slideIn 0.3s ease;
+}
+
+.notice-success {
+	background: #d4edda;
+	border: 1px solid #c3e6cb;
+	color: #155724;
+}
+
+.notice-error {
+	background: #f8d7da;
+	border: 1px solid #f5c6cb;
+	color: #721c24;
+}
+
+@keyframes slideIn {
+	from {
+		opacity: 0;
+		transform: translateY(-10px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+	.tracker-tabs-nav {
+		flex-wrap: wrap;
+	}
+
+	.progress-stats {
+		grid-template-columns: 1fr;
+	}
+
+	.tracker-content svg {
+		max-width: 100%;
+		height: auto;
+	}
+}
+
+/* Dark mode adjustments */
+.theme-dark .notice-success {
+	background: #1e4620;
+	border-color: #2d5a2e;
+	color: #a8d5ab;
+}
+
+.theme-dark .notice-error {
+	background: #4a1f1f;
+	border-color: #5e2a2a;
+	color: #f5a3a3;
+}

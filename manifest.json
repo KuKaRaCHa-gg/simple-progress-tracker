@@ -1,0 +1,10 @@
+{
+	"id": "simple-progress-tracker",
+	"name": "Simple Progress Tracker",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "A straightforward, no-frills system for tracking personal progress in real-life stats (physical, mental, intellectual, etc.) with EXP-like points and visualizations.",
+	"author": "Your Name",
+	"authorUrl": "https://github.com/yourusername",
+	"isDesktopOnly": false
+}
